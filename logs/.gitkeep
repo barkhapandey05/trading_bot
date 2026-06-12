@@ -1,0 +1,22 @@
+# This file is intentionally left mostly empty.
+# The logs/ directory is tracked so git preserves it,
+# but actual .log files are excluded via .gitignore.
+#
+# Log files are created automatically at runtime in:
+#   logs/trading_bot.log
+#
+# Sample log entry format:
+# 2024-01-15 10:30:40 | INFO     | trading_bot.cli          | Trading Bot Logger Initialized
+# 2024-01-15 10:30:41 | INFO     | trading_bot.cli          | User input received | symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None
+# 2024-01-15 10:30:41 | INFO     | trading_bot.validators   | Symbol validated: BTCUSDT
+# 2024-01-15 10:30:41 | INFO     | trading_bot.validators   | Order side validated: BUY
+# 2024-01-15 10:30:41 | INFO     | trading_bot.validators   | Order type validated: MARKET
+# 2024-01-15 10:30:41 | INFO     | trading_bot.validators   | Quantity validated: 0.001
+# 2024-01-15 10:30:41 | INFO     | trading_bot.validators   | All inputs validated successfully
+# 2024-01-15 10:30:42 | INFO     | trading_bot.client       | Initialising Binance Futures Testnet client...
+# 2024-01-15 10:30:42 | INFO     | trading_bot.client       | Binance client initialised successfully.
+# 2024-01-15 10:30:42 | INFO     | trading_bot.orders       | Order request received | symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None
+# 2024-01-15 10:30:42 | INFO     | trading_bot.client       | → API REQUEST: futures_create_order | {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+# 2024-01-15 10:30:43 | INFO     | trading_bot.client       | ← API RESPONSE: {'orderId': 4611685018421742138, 'symbol': 'BTCUSDT', 'status': 'FILLED', ...}
+# 2024-01-15 10:30:43 | INFO     | trading_bot.orders       | Order placed successfully | orderId=4611685018421742138 status=FILLED
+# 2024-01-15 10:30:43 | INFO     | trading_bot.cli          | Order workflow completed successfully.

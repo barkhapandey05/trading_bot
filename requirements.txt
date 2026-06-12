@@ -1,0 +1,27 @@
+# Python dependencies for the Binance Futures Testnet Trading Bot
+# Install with: pip install -r requirements.txt
+
+# ── Core Binance Library ──────────────────────────────────────────────────────
+python-binance==1.0.19          # Official Binance API wrapper
+
+# ── Environment Variable Management ──────────────────────────────────────────
+python-dotenv==1.0.0            # Load .env file into os.environ
+
+# ── CLI & UX Enhancements ─────────────────────────────────────────────────────
+colorama==0.4.6                 # Cross-platform ANSI color codes in terminal
+
+# ── HTTP Requests (used by python-binance internally) ────────────────────────
+requests==2.31.0                # HTTP library with timeout/retry support
+urllib3==2.0.7                  # HTTP client used by requests
+
+# ── Cryptography (required by python-binance for HMAC signing) ───────────────
+cryptography==41.0.7            # Required for API signature generation
+
+# ── Standard Library (already included in Python 3.x, listed for clarity) ───
+# argparse    – CLI argument parsing
+# logging     – Log management
+# re          – Regular expressions for input validation
+# time        – Sleep/delay for retry logic
+# os          – Environment and file path utilities
+# datetime    – Timestamp formatting
+# typing      – Type hints

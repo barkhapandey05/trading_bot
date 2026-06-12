@@ -1,0 +1,78 @@
+LIMIT ORDER EXAMPLE
+===================
+
+Command:
+    python cli.py --symbol BTCUSDT --side SELL --type LIMIT --quantity 0.001 --price 110000
+
+Expected Terminal Output:
+─────────────────────────────────────────────────────────────────────────────
+
+  ╔══════════════════════════════════════════════════════════╗
+  ║         BINANCE FUTURES TESTNET TRADING BOT              ║
+  ║              USDT-M Perpetual Contracts                  ║
+  ╚══════════════════════════════════════════════════════════╝
+
+════════════════════════════════════════════════════════════
+  📋  ORDER SUMMARY
+════════════════════════════════════════════════════════════
+  Symbol            : BTCUSDT
+  Side              : SELL
+  Order Type        : LIMIT
+  Quantity          : 0.001
+  Price             : 110000.00000000
+════════════════════════════════════════════════════════════
+
+────────────────────────────────────────────────────────────
+  ⚠️  Do you want to place this order? [Y/N]: Y
+
+  ⏳  Placing order on Binance Futures Testnet...
+
+════════════════════════════════════════════════════════════
+  ✅  ORDER PLACED SUCCESSFULLY
+════════════════════════════════════════════════════════════
+  Order ID             : 4611685018421742999
+  Symbol               : BTCUSDT
+  Side                 : SELL
+  Order Type           : LIMIT
+  Status               : NEW
+  Executed Qty         : 0
+  Avg Price            : 110000.00000000
+  Client Order ID      : x-Cb7ytekJab96c78d910
+  Time (UTC)           : 2024-01-15 10:32:00 UTC
+════════════════════════════════════════════════════════════
+
+─────────────────────────────────────────────────────────────────────────────
+
+Notes:
+- LIMIT orders specify the exact price at which you want to trade.
+- Status NEW means the order is open and waiting to be filled.
+- The order will execute when the market reaches your limit price.
+- timeInForce is set to GTC (Good Till Cancelled) by default,
+  meaning the order stays open until filled or manually cancelled.
+- Avg Price shows 0 until the order is at least partially filled.
+
+Use Case:
+- Use LIMIT orders when you want price control over your trades.
+- A SELL LIMIT at 110000 will only execute if BTC price rises to 110000.
+- If the price never reaches your limit, the order remains open.
+
+Validation Errors (what the bot will print for bad inputs):
+─────────────────────────────────────────────────────────────────────────────
+
+Missing --price for LIMIT order:
+  Command: python cli.py --symbol BTCUSDT --side SELL --type LIMIT --quantity 0.001
+  Error:
+    ════════════════════════════════════════════════════════════
+      ❌  INPUT VALIDATION ERROR
+    ────────────────────────────────────────────────────────────
+      Price is required for LIMIT orders. Use --price <value>.
+    ════════════════════════════════════════════════════════════
+
+Invalid quantity (negative):
+  Command: python cli.py --symbol BTCUSDT --side BUY --type MARKET --quantity -1
+  Error:
+    ════════════════════════════════════════════════════════════
+      ❌  INPUT VALIDATION ERROR
+    ────────────────────────────────────────────────────────────
+      Quantity must be a positive number. Got: -1.0
+    ════════════════════════════════════════════════════════════

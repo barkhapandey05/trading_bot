@@ -1,0 +1,55 @@
+MARKET ORDER EXAMPLE
+====================
+
+Command:
+    python cli.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.001
+
+Expected Terminal Output:
+─────────────────────────────────────────────────────────────────────────────
+
+  ╔══════════════════════════════════════════════════════════╗
+  ║         BINANCE FUTURES TESTNET TRADING BOT              ║
+  ║              USDT-M Perpetual Contracts                  ║
+  ╚══════════════════════════════════════════════════════════╝
+
+════════════════════════════════════════════════════════════
+  📋  ORDER SUMMARY
+════════════════════════════════════════════════════════════
+  Symbol            : BTCUSDT
+  Side              : BUY
+  Order Type        : MARKET
+  Quantity          : 0.001
+  Price             : MARKET (best available)
+════════════════════════════════════════════════════════════
+
+────────────────────────────────────────────────────────────
+  ⚠️  Do you want to place this order? [Y/N]: Y
+
+  ⏳  Placing order on Binance Futures Testnet...
+
+════════════════════════════════════════════════════════════
+  ✅  ORDER PLACED SUCCESSFULLY
+════════════════════════════════════════════════════════════
+  Order ID             : 4611685018421742138
+  Symbol               : BTCUSDT
+  Side                 : BUY
+  Order Type           : MARKET
+  Status               : FILLED
+  Executed Qty         : 0.001
+  Avg Price            : 67423.50000000
+  Client Order ID      : x-Cb7ytekJbb96b67g89a
+  Time (UTC)           : 2024-01-15 10:30:45 UTC
+════════════════════════════════════════════════════════════
+
+─────────────────────────────────────────────────────────────────────────────
+
+Notes:
+- MARKET orders execute immediately at the best available price.
+- The "Avg Price" shows the actual fill price after execution.
+- "Executed Qty" matches the requested quantity if fully filled.
+- Status FILLED means the order was completely executed.
+
+Use Case:
+- Use MARKET orders when you need immediate execution.
+- The price may differ slightly from the current displayed price
+  due to slippage (especially for large orders or thin liquidity).

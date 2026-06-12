@@ -1,0 +1,72 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# .gitignore — Git Ignore Rules for the Trading Bot Project
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── CRITICAL: Secrets ─────────────────────────────────────────────────────────
+# NEVER commit your .env file — it contains your API keys!
+.env
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ── Virtual Environments ──────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ── Log Files ────────────────────────────────────────────────────────────────
+# Keep the logs/ directory (tracked), but exclude actual log content
+logs/*.log
+logs/*.log.*
+
+# ── IDE / Editor ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ── pytest / Testing ──────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+*.coveragerc
+
+# ── MyPy ─────────────────────────────────────────────────────────────────────
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ── Jupyter Notebooks ────────────────────────────────────────────────────────
+.ipynb_checkpoints
+
+# ── Distribution / Packaging ─────────────────────────────────────────────────
+*.manifest
+*.spec
